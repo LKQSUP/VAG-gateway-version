@@ -41,7 +41,7 @@ openobd-protocol==1.15.0
 openobd-utils==1.15.2
 packaging==24.2
 pandas==2.2.3
-pillow==11.0.0
+pillow==12.1.1
 proto-plus==1.24.0
 protobuf  # Remove version constraint for pip compatibility resolution
 pyarrow==18.0.0
